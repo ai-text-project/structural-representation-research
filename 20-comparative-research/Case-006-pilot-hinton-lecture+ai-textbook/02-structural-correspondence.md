@@ -542,6 +542,12 @@ The comparison helps clarify these responsibilities without establishing that th
 
 ---
 
+![Fig. 04 — Space, Geometry, and Transformation](figures/fig-04-space-geometry-transformation.png)
+
+*Figure 04. Three distinct explanatory responsibilities: representational space, relational geometry, and dynamic transformation. The illustrations are conceptual and do not represent empirically measured internal model structures.*
+
+---
+
 ## 14. From Static Projection to Dynamic Representation
 
 Historical dialogue materials associated with the AI Textbook include an intuitive description of Latent Space as a highly multidimensional screen.

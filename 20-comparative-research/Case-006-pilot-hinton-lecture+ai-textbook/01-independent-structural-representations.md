@@ -51,6 +51,12 @@ Its responsibility is not to maximize correspondence between the two sources.
 Its responsibility is to preserve their respective explanatory identities.
 
 ---
+![Fig. 02 — Independent Structural Representations](figures/fig-02-independent-structural-representations.png)
+
+*Figure 02. Independent structural representations of Hinton's explanatory structure and the AI Textbook.
+Each representation retains its own explanatory identity and evidence boundary before comparative correspondence is examined.*
+
+---
 
 ## 3. Representation Principles
 

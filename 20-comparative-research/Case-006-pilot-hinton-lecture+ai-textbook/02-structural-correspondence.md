@@ -160,6 +160,12 @@ The table provides a comparative orientation rather than a mathematical mapping.
 
 ---
 
+![Fig. 03 — Structural Correspondence](figures/fig-03-structural-correspondence.png)
+
+*Figure 03. Six structural correspondences between Hinton's explanatory structure and the AI Textbook. These correspondences identify related explanatory responsibilities without establishing theoretical equivalence or computational identity.*
+
+---
+
 # Part I — Principal Structural Correspondences
 
 ---

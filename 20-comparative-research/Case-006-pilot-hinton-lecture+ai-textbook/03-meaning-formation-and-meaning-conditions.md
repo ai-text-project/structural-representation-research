@@ -628,6 +628,14 @@ Changes in dialogue context are therefore distinguished from changes in model pa
 
 ---
 
+![Fig. 06 — Transformation under and of Conditions](figures/fig-06-transformation-under-of-conditions.png)
+
+*Figure 06. Conceptual distinction between transformation under contextual conditions and transformation of contextual conditions through iterative human–AI dialogue. The two processes retain distinct explanatory responsibilities. This illustration is conceptual and provisional.*
+
+
+
+---
+
 ## 20. Central Conceptual Consideration
 
 The central consideration emerging from Domain B can be expressed as follows:

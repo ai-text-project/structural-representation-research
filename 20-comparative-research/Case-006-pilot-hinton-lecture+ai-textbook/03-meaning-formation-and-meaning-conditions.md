@@ -550,6 +550,12 @@ The broader cycle includes actions and decisions performed by the human particip
 
 ---
 
+![Fig. 05 — Nested Structure of Meaning Formation](figures/fig-05-nested-structure-of-meaning-formation.png)
+
+*Figure 05. Analytical nesting of Meaning Formation within the broader dialogue-level Formation of Meaning Conditions. The two temporal scopes retain distinct explanatory responsibilities. This conceptual illustration does not establish a computational architecture or an empirically validated mechanism.*
+
+---
+
 ## 19. Minimal Formal Illustration
 
 A simplified notation can assist in distinguishing the two explanatory objects.

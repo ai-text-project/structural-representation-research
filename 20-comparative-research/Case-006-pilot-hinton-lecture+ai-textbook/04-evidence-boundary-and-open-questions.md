@@ -270,6 +270,15 @@ They do not constitute universal classifications of the same terminology in othe
 
 ---
 
+![Fig. 07 — Evidence Boundary Architecture](figures/fig-07-evidence-boundary-architecture.png)
+
+*Figure 07. Evidence Boundary Architecture of Case-006. The five epistemic categories distinguish evidential responsibilities without constituting a quantitative ranking. The three explanatory domains retain their respective boundaries, and unresolved questions remain open. Structural interpretation does not establish scientific validation.*
+
+
+
+---
+
+
 # Part II — Evidence Boundary of Domain A
 
 ---
